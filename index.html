@@ -3,88 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PixlFix - Professional Photo Enhancement</title>
+    <title>PixlFix Underwater – underwater colour correction for photos and video</title>
+    <meta name="description" content="PixlFix Underwater brings back the true colours of your dive photos and videos. Auto correction, video that follows every scene, batch processing and RAW. On Android, with iPhone, Mac and Windows.">
     <link rel="canonical" href="https://www.pixlfixapp.com/" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/skeleton/2.0.4/skeleton.min.css">
-    <style>
-        /* The CSS version of your Compose WaterColorBackground */
-        body { 
-            background: linear-gradient(135deg, 
-                #4facfe 0%,   /* blueOceanWaterTop */
-                #00c6ff 25%,  /* blueOcean */
-                #0072ff 50%,  /* blueOceanDarker */
-                #003366 100%  /* blueOceanDarkest */
-            ); 
-            background-attachment: fixed;
-            min-height: 100vh;
-            color: #ffffff; /* White text for contrast */
-            text-align: center; 
-            padding-top: 100px;
-            margin: 0;
-            font-family: "HelveticaNeue", "Helvetica Neue", Helvetica, Arial, sans-serif;
-        }
-
-        .app-icon { 
-            width: 280px; 
-            margin-bottom: 20px; 
-            box-shadow: none; 
-        }
-
-        h1 { 
-            font-weight: 700; 
-            margin-bottom: 10px; 
-            color: #ffffff;
-            letter-spacing: 1px;
-        }
-
-        .tagline { 
-            color: #d1e9ff; /* Light blue text for readability */
-            font-size: 1.8rem; 
-            margin-bottom: 40px; 
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .download-btn img { 
-            height: 64px; 
-            transition: transform 0.2s; 
-        }
-
-        .download-btn img:hover { 
-            transform: scale(1.05); 
-        }
-
-        footer { 
-            margin-top: 100px; 
-            padding-bottom: 40px;
-            font-size: 1.2rem; 
-            color: #a1c4fd; 
-        }
-
-        footer a {
-            color: #ffffff;
-            text-decoration: none;
-            border-bottom: 1px solid rgba(255,255,255,0.3);
-        }
-    </style>
+    <meta property="og:title" content="PixlFix Underwater">
+    <meta property="og:description" content="True colours, back in one tap: underwater colour correction for photos and video.">
+    <meta property="og:image" content="https://www.pixlfixapp.com/images/screen-1.jpg">
+    <meta name="theme-color" content="#0a3d6b">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <div class="container">
-        <img src="pixlfix-underwater-logo.png" alt="PixlFix Icon" class="app-icon">
-        
-        <p class="tagline">The ultimate Android tool for underwater colour correction.</p>
+<nav class="nav">
+    <a class="brand" href="/"><img src="pixlfix-underwater-logo.png" alt="PixlFix Underwater"></a>
+    <div class="links">
+        <a href="#features" class="hide-small">Features</a>
+        <a href="#premium" class="hide-small">Premium</a>
+        <a href="#desktop">Mac &amp; Windows</a>
+    </div>
+</nav>
 
-        <a href="https://play.google.com/store/apps/details?id=com.pixlfix.pixlfixunderwater" class="download-btn">
+<header class="hero wrap">
+    <img class="logo" src="pixlfix-underwater-logo.png" alt="PixlFix Underwater">
+    <h1>True colours, back in one tap</h1>
+    <p class="lead">Underwater colour correction for your dive photos and videos. Remove the blue and green cast, fine-tune every detail, and export at full quality.</p>
+    <div class="badges">
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.pixlfix.pixlfixunderwater">
             <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
         </a>
-
-        <footer>
-            <p>&copy; 2026 PixlFix. All rights reserved.</p>
-            <a href="privacy.html">Privacy Policy</a>
-        </footer>
+        <span class="pill soon">iPhone &amp; iPad <small>· coming soon</small></span>
+        <a class="pill desktop" href="#desktop">Mac &amp; Windows · Premium</a>
     </div>
+</header>
+
+<div class="shots" aria-label="Screenshots">
+    <img src="images/screen-1.jpg" alt="Auto correction of a manta ray photo, before and after" loading="lazy">
+    <img src="images/screen-2.jpg" alt="Video correction of a turtle clip with slow motion and white balance" loading="lazy">
+    <img src="images/screen-3.jpg" alt="A green-water reef photo corrected to natural colours" loading="lazy">
+    <img src="images/screen-4.jpg" alt="Fine-tuning sliders for strength, white balance and tone" loading="lazy">
+    <img src="images/screen-5.jpg" alt="Batch correction of a folder of photos" loading="lazy">
+    <img src="images/screen-6.jpg" alt="Export settings: RAW photos, JPEG quality and metadata" loading="lazy">
+</div>
+
+<main>
+    <section id="features" class="wrap">
+        <h2>Made for what the water does to colour</h2>
+        <p class="sub">Water soaks up reds first, so every dive photo comes back blue or green. PixlFix puts the colours back, for single shots and whole dives.</p>
+        <div class="grid">
+            <div class="card"><h3>Auto correction</h3><p>One tap works out the best settings for each photo or clip, tuned on real dive photos.</p></div>
+            <div class="card"><h3>Video that follows every scene</h3><p>Colours adjust as you swim from blue water to the reef. Preview live, trim, slow-mo, then export in 4K, HDR or SDR.</p></div>
+            <div class="card"><h3>Before and after</h3><p>Drag the split slider or hold to compare, so you can see exactly what changed.</p></div>
+            <div class="card"><h3>Fine-tune and presets</h3><p>Strength, white balance, tone and underwater effects, plus ready-made presets and your own.</p></div>
+            <div class="card"><h3>Batch photos and videos</h3><p>Correct a whole folder from a dive in one go, with the preset you choose.</p></div>
+            <div class="card"><h3>RAW photos</h3><p>Opens RAW files from Olympus / OM System, DJI DNG and more, and saves at full resolution.</p></div>
+            <div class="card"><h3>Straight from your camera <span class="tag">BETA</span></h3><p>Import from GoPro, DJI and OM System cameras over Wi-Fi on your phone or tablet.</p></div>
+            <div class="card"><h3>Full quality, your way</h3><p>JPEG quality control, PNG, frames saved from video, and the original photo metadata kept.</p></div>
+        </div>
+    </section>
+
+    <section id="premium" class="wrap">
+        <h2>Premium</h2>
+        <p class="sub">PixlFix is free to use with ads. Premium unlocks everything and supports new underwater tools.</p>
+        <ul class="premium">
+            <li><strong>PixlFix for Mac and Windows</strong>, included</li>
+            <li>No ads while editing or exporting</li>
+            <li>Unlimited batch image and video processing</li>
+            <li>Your signature watermark on exports</li>
+            <li>Import from GoPro, DJI and OM System cameras</li>
+            <li>Slow motion video</li>
+            <li>RAW photo saving</li>
+            <li>Offline exports</li>
+        </ul>
+    </section>
+
+    <section id="desktop" class="wrap">
+        <div class="desktop-box">
+            <h2>PixlFix for Mac &amp; Windows</h2>
+            <p class="sub" style="margin-bottom:0">Edit on the big screen. <span class="gold-text">Included with your Premium subscription.</span></p>
+            <div class="downloads">
+                <a class="btn" href="https://github.com/kevkane87/pixlfix-website/releases/latest/download/PixlFix-Underwater-Mac.dmg">
+                    Download for Mac <small>Apple silicon (M1 or later)</small>
+                </a>
+                <a class="btn" href="https://github.com/kevkane87/pixlfix-website/releases/latest/download/PixlFix-Underwater-Windows.msi">
+                    Download for Windows <small>Windows 10 or 11, 64-bit</small>
+                </a>
+            </div>
+            <ol class="steps">
+                <li><strong>Download and install</strong> PixlFix on your computer.</li>
+                <li>On your phone, open PixlFix and go to <strong>Settings → Desktop App → Get link code</strong>.</li>
+                <li><strong>Type the code</strong> into PixlFix on your computer. Done.</li>
+            </ol>
+            <p class="note">Use PixlFix on up to 2 computers. Linking another one replaces the oldest.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:support@pixlfixapp.com">support@pixlfixapp.com</a>
+    </p>
+    <p>&copy; 2026 PixlFix. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
