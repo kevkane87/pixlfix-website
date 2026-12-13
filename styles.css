@@ -66,7 +66,7 @@ a { color: var(--blue-light); }
 }
 
 /* ---- sections */
-section { padding: 56px 0; }
+section, section.wrap { padding-top: 56px; padding-bottom: 56px; }
 section h2 { font-size: clamp(26px, 4vw, 36px); text-align: center; margin: 0 0 10px; }
 section p.sub { text-align: center; color: var(--ink-soft); margin: 0 auto 36px; max-width: 620px; }
 
@@ -80,6 +80,16 @@ section p.sub { text-align: center; color: var(--ink-soft); margin: 0 auto 36px;
 .card p { margin: 0; color: var(--ink-soft); font-size: 15px; }
 .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.5px; padding: 2px 7px; border-radius: 6px; margin-left: 6px;
   color: #3a2600; background: var(--gold); vertical-align: 2px; }
+
+/* ---- highlights: what sets PixlFix apart */
+.highlights { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+section.highlights { padding-top: 24px; padding-bottom: 16px; }
+.hl { border-radius: 16px; padding: 20px; background: linear-gradient(160deg, rgba(0, 181, 214, 0.16), rgba(0, 83, 217, 0.10)); border: 1px solid rgba(74, 144, 255, 0.35); }
+.hl.gold { background: rgba(0, 0, 0, 0.25); border-color: rgba(255, 200, 69, 0.5); }
+.hl-k { font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: var(--cyan); }
+.hl.gold .hl-k { background: var(--gold); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hl h3 { margin: 6px 0 6px; font-size: 18px; line-height: 1.3; }
+.hl p { margin: 0; color: var(--ink-soft); font-size: 14.5px; }
 
 /* ---- premium list */
 .premium { max-width: 620px; margin: 0 auto; list-style: none; padding: 0; }
