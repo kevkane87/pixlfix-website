@@ -133,3 +133,7 @@ footer a { color: var(--ink); margin: 0 10px; }
   .nav .links a.hide-small { display: none; }
   .shots img { width: 190px; }
 }
+
+/* the two effect screenshots above the effect cards */
+.fx-shots { padding-top: 0; margin-bottom: 12px; }
+.fx-shots img { width: 260px; }
