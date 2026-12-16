@@ -47,6 +47,8 @@ a { color: var(--blue-light); }
 
 .badges { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; }
 .badges .play img { height: 62px; display: block; }
+/* Apple's badge has no built-in padding (Google's does): this height matches them visually */
+.badges .appstore img { height: 42px; display: block; }
 .pill {
   display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 20px;
   border-radius: 10px; font-weight: 600; font-size: 15px; text-decoration: none; white-space: nowrap;
